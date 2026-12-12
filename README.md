@@ -22,6 +22,8 @@ Computer with MATLAB software
 
 ## Output:
 <img width="697" height="522" alt="image" src="https://github.com/user-attachments/assets/6c93ea6a-9c23-4091-b40e-ef5530b5353e" />
+<img width="1057" height="720" alt="image" src="https://github.com/user-attachments/assets/ca566ff2-f714-4b71-a728-4e2acc253ba4" />
+
 
 ## Result:
 Thus the bode plot for the given transfer function was drawn and verified using MATLAB. <br>
