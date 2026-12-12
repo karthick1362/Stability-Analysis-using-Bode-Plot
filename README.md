@@ -28,9 +28,13 @@ Computer with MATLAB software
 ## Result:
 Thus the bode plot for the given transfer function was drawn and verified using MATLAB. <br>
 Gain margin = 12.0000
+
 Phase Margin = 60.4231
+
 Gain crossover frequency = 4.4751
+
 Phase crossover frequency = 0.9070
+
 The system is stable
 
 
